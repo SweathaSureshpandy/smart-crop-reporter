@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Home | Smart Crop Reporter</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  <link rel="icon" href="images/crop logo.png" type="image/png">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet" />
+
+  <!-- Carousel and Page Styling -->
+  <style>
+    /* Banner/Carousel Settings */
+    .carousel-item {
+      height: 60vh;
+      min-height: 300px;
+      background: no-repeat center center scroll;
+      background-size: cover;
+    }
+
+    .carousel-caption {
+      background-color: rgba(0, 120, 0, 0.6);
+      padding: 20px;
+      border-radius: 10px;
+    }
+
+    .carousel-caption h1,
+    .carousel-caption p {
+      color: white;
+    }
+
+    /* Home Page Background */
+    body {
+      background-color: #f0fff0; /* Light green theme */
+    }
+  </style>
+</head>
+<body>
+
+  <!--  Navigation Bar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-success">
+    <div class="container-fluid">
+      <a class="navbar-brand" href="index.html"> Smart Crop Reporter</a>
+      <ul class="navbar-nav ms-auto">
+        
+        <li class="nav-item"><a class="nav-link active" href="index.html">Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="login.html">Login</a></li>
+        <li class="nav-item"><a class="nav-link" href="report.html">Report</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!--  Sliding Banner with definition -->
+  <div id="bannerCarousel" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active" style="background-image: url('images/banner.jpg')">
+        <div class="carousel-caption">
+          <h1>Smart Crop Reporting</h1>
+          <p>Identify, report, and solve crop issues effectively.</p>
+        </div>
+      </div>
+
+      <!-- Slide 2 -->
+      <div class="carousel-item" style="background-image: url('images/banner_3.jpg')">
+        <div class="carousel-caption">
+          <h1>AgriTech at your fingertips</h1>
+          <p>Using modern technology to support farmers.</p>
+        </div>
+      </div>
+
+      <!-- Slide 3 -->
+      <div class="carousel-item" style="background-image: url('images/banner_2.avif')">
+        <div class="carousel-caption">
+          <h1>Boost Productivity</h1>
+          <p>Smart diagnostics and real-time support.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Banner Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#bannerCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#bannerCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+  </div>
+
+  <!--  Welcome Message and Login Button -->
+  <section class="text-center mt-5">
+    <h2>Welcome to Smart Crop Reporter</h2>
+    <p class="lead">Click below to begin reporting your crop issues.</p>
+    <a href="login.html" class="btn btn-success btn-lg">Login to Start</a>
+  </section>
+
+  <!-- Common Crop Issues with Solutions -->
+  <section class="container my-5">
+    <h2 class="text-center mb-4"> Common Crop Issues & Prevention</h2>
+    <div class="row text-center">
+      
+      <!--  Rice Problem -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/rice.webp" class="card-img-top" alt="Rice Crop">
+          <div class="card-body">
+            <h5 class="card-title">Rice - Stem Borer</h5>
+            <p class="card-text">
+              <strong>Prevention:</strong> Use Trichogramma, maintain water level, and avoid excess nitrogen.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!--  Wheat Problem -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/wheat.webp" class="card-img-top" alt="Wheat Crop">
+          <div class="card-body">
+            <h5 class="card-title">Wheat - Aphids</h5>
+            <p class="card-text">
+              <strong>Prevention:</strong> Spray neem oil; encourage ladybugs and other natural predators.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!--  Maize Problem -->
+      <div class="col-md-4 mb-4">
+        <div class="card h-100 shadow-sm">
+          <img src="images/maize.jpg" class="card-img-top" alt="Maize Crop">
+          <div class="card-body">
+            <h5 class="card-title">Maize - Fall Armyworm</h5>
+            <p class="card-text">
+              <strong>Prevention:</strong> Hand-pick larvae, use pheromone traps, rotate crops regularly.
+            </p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!--  Bootstrap JS (for carousel) -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
